@@ -1,0 +1,16 @@
+{
+  "client_id": "https://h0tak88r.github.io/as-cimd-probe/client.json",
+  "client_name": "AS CIMD Probe",
+  "redirect_uris": [
+    "https://example.com/asprobe-cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
